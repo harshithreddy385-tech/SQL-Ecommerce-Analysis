@@ -17,6 +17,8 @@ Identify high-value customers
 Study sales trends by date
 
 Understand demographic patterns
+Took the dataset from kaggle and queries written in workbench
+
 
 
 
